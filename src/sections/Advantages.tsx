@@ -9,7 +9,7 @@ export function Advantages() {
         <SectionHeading
           eyebrow="Keunggulan"
           title="Kenapa Memilih Layanan Kami"
-          subtitle="Poin-poin berikut adalah contoh. Sesuaikan dengan keunggulan yang sebenarnya."
+          subtitle="Terapis datang ke kamar hotel & unit apartemen Anda — privat, sopan, dan tepat waktu."
         />
         <div className="grid gap-5 md:grid-cols-3">
           {ADVANTAGES.map((adv) => {

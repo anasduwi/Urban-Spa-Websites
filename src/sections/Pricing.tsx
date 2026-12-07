@@ -15,7 +15,7 @@ export function Pricing() {
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         <SectionHeading
           eyebrow="Daftar Harga"
-          title="Tarif Layanan"
+          title="Tarif Spa Panggilan Hotel & Apartemen"
           subtitle="Tarif pasti di bawah ini — hubungi kami untuk konfirmasi jadwal terbaru."
         />
 

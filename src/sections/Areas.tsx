@@ -11,8 +11,8 @@ export function Areas() {
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         <SectionHeading
           eyebrow="Area Layanan"
-          title="Wilayah Jangkauan Kami"
-          subtitle="Daftar wilayah berikut adalah contoh. Ganti dengan area operasional yang sebenarnya."
+          title="Wilayah Layanan Hotel & Apartemen Jabodetabek"
+          subtitle="Khusus hotel & apartemen di seluruh Jabodetabek — sebutkan lokasi Anda saat reservasi."
         />
         <div className="grid gap-5 md:grid-cols-2">
           {AREAS.map((area) => (

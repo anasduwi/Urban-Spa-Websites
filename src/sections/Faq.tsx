@@ -9,8 +9,8 @@ export function Faq() {
       <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
         <SectionHeading
           eyebrow="FAQ"
-          title="Pertanyaan yang Sering Diajukan"
-          subtitle="Jawaban berikut adalah contoh. Sesuaikan dengan kebijakan operasional yang sebenarnya."
+          title="FAQ Spa Panggilan Hotel & Apartemen"
+          subtitle="Info reservasi, privasi kamar, dan kebijakan layanan hotel & apartemen."
         />
         <Accordion items={FAQS} />
       </div>

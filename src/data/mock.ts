@@ -18,9 +18,9 @@ export const HERO_SLIDES: HeroSlide[] = [
   {
     id: 'slide-1',
     eyebrow: 'Layanan 24 Jam',
-    title: 'Spa & Pijat Panggilan ke Rumah Anda',
+    title: 'Spa & Pijat Panggilan ke Hotel & Apartemen',
     subtitle:
-      'Nikmati relaksasi profesional di rumah, kos, apartemen, atau hotel — kapan saja, tanpa perlu keluar rumah.',
+      'Terapis profesional datang ke kamar hotel atau unit apartemen Anda di Jabodetabek — 24 jam, privasi terjaga, tanpa perlu keluar kamar.',
   },
   {
     id: 'slide-2',
@@ -44,7 +44,7 @@ export const SERVICES: ServiceItem[] = [
     id: 'tradisional',
     title: 'Spa Tradisional',
     category: 'treatment',
-    description: 'Pijatan tradisional untuk meredakan pegal dan ketegangan otot.',
+    description: 'Pijatan tradisional untuk meredakan pegal dan ketegangan otot, dikerjakan di kamar hotel/unit apartemen Anda.',
     durationMinutes: [60, 120],
     priceFrom: 150000,
     icon: Hand,
@@ -54,7 +54,7 @@ export const SERVICES: ServiceItem[] = [
     id: 'aromaterapi',
     title: 'Spa Aromaterapi',
     category: 'treatment',
-    description: 'Pijatan relaksasi dengan minyak esensial aroma menenangkan.',
+    description: 'Pijatan relaksasi dengan minyak esensial aroma menenangkan di kamar hotel/unit apartemen Anda.',
     durationMinutes: [60, 120],
     priceFrom: 150000,
     icon: Flower2,
@@ -64,7 +64,7 @@ export const SERVICES: ServiceItem[] = [
     id: 'bodyscrub',
     title: 'Body Scrub',
     category: 'treatment',
-    description: 'Lulur badan untuk mengangkat sel kulit mati dan mencerahkan kulit.',
+    description: 'Lulur badan untuk mengangkat sel kulit mati dan mencerahkan kulit, dilayani di kamar hotel/unit apartemen Anda.',
     durationMinutes: [60, 120],
     priceFrom: 150000,
     icon: Droplets,
@@ -73,7 +73,7 @@ export const SERVICES: ServiceItem[] = [
     id: 'full-body-treatment',
     title: 'Full Body Treatment',
     category: 'treatment',
-    description: 'Paket perawatan lengkap 120 menit: pijat + scrub + aromaterapi.',
+    description: 'Paket perawatan lengkap 120 menit di kamar hotel/unit apartemen: pijat + scrub + aromaterapi.',
     durationMinutes: [120],
     priceFrom: 400000,
     icon: Sparkles,
@@ -174,7 +174,7 @@ export const TESTIMONIALS: Testimonial[] = [
     name: 'Bapak Andi',
     area: 'Bekasi',
     rating: 5,
-    text: 'Praktis sekali, tidak perlu keluar rumah. Reservasi via WhatsApp cepat direspons, malam itu juga langsung dapat jadwal.',
+    text: 'Praktis sekali, tidak perlu keluar kamar. Reservasi via WhatsApp cepat direspons, malam itu juga langsung dapat jadwal.',
   },
   {
     id: 't3',
@@ -206,25 +206,25 @@ export const TESTIMONIALS: Testimonial[] = [
   },
 ];
 
-/** FAQ CONTOH. */
+/** FAQ LAYANAN HOTEL & APARTEMEN. */
 export const FAQS: Faq[] = [
   {
     id: 'f1',
-    question: 'Bagaimana cara memesan layanan?',
+    question: 'Bagaimana cara memesan ke hotel/apartemen?',
     answer:
-      'Hubungi kami melalui tombol WhatsApp atau isi formulir kontak di bawah. Sertakan nama, layanan yang diinginkan, dan alamat lengkap Anda.',
+      'Hubungi kami melalui tombol WhatsApp atau isi formulir kontak di bawah. Sertakan nama, layanan yang diinginkan, nama hotel/apartemen + no. kamar/unit + kota, dan jadwal yang diinginkan. Terapis akan menghubungi Anda via WhatsApp untuk koordinasi kedatangan.',
   },
   {
     id: 'f2',
     question: 'Apakah layanan tersedia 24 jam?',
     answer:
-      'Ya, kami buka 24 jam setiap hari. Anda bisa memesan kapan saja, termasuk malam hari dan akhir pekan.',
+      'Ya, kami buka 24 jam setiap hari. Anda bisa memesan kapan saja, termasuk malam hari dan akhir pekan — cocok untuk tamu hotel yang baru check-in atau pulang larut.',
   },
   {
     id: 'f3',
     question: 'Wilayah mana saja yang dilayani?',
     answer:
-      'Kami melayani seluruh Jabodetabek: Jakarta (Selatan, Timur, Barat, Utara, Pusat) serta Bogor, Depok, Tangerang, Tangerang Selatan, dan Bekasi. Lihat daftar lengkapnya pada bagian Area.',
+      'Kami khusus melayani panggilan ke hotel & apartemen di seluruh Jabodetabek: Jakarta (Selatan, Timur, Barat, Utara, Pusat) serta Bogor, Depok, Tangerang, Tangerang Selatan, dan Bekasi. Lihat daftar lengkapnya pada bagian Area.',
   },
   {
     id: 'f4',
@@ -234,9 +234,15 @@ export const FAQS: Faq[] = [
   },
   {
     id: 'f5',
-    question: 'Apakah privasi saya terjaga?',
+    question: 'Apakah privasi saya terjaga di hotel/apartemen?',
     answer:
-      'Kami mengutamakan profesionalitas dan kenyamanan pelanggan. Seluruh sesi dilakukan secara profesional sesuai standar layanan.',
+      'Kami mengutamakan profesionalitas dan kenyamanan pelanggan. Sesi dilakukan secara profesional di kamar/unit Anda oleh terapis yang sopan, dan data tamu tidak disebar.',
+  },
+  {
+    id: 'f6',
+    question: 'Apakah bisa pesan untuk kamar orang lain atau pasangan?',
+    answer:
+      'Bisa. Cantumkan nama tamu yang menginap dan no. kamar/unit saat reservasi via WhatsApp agar koordinasi kedatangan terapis berjalan lancar.',
   },
 ];
 

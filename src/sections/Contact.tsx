@@ -66,7 +66,7 @@ export function Contact() {
         <SectionHeading
           eyebrow="Kontak & Reservasi"
           title="Pesan Jadwal Anda Sekarang"
-          subtitle="Isi formulir di bawah — pesanan diteruskan ke WhatsApp. Tanpa akun, tanpa aplikasi tambahan."
+          subtitle="Isi formulir di bawah — pesanan diteruskan ke WhatsApp. Khusus hotel & apartemen Jabodetabek."
         />
         <div className="grid gap-6 lg:grid-cols-5">
           <Card className="reveal lg:col-span-2 !bg-brand-900 !text-blush-100">
@@ -185,7 +185,7 @@ export function Contact() {
                   id="catatan"
                   value={note}
                   onChange={(e) => setNote(e.target.value)}
-                  placeholder="Contoh: alamat, jadwal yang diinginkan"
+                  placeholder="Contoh: Hotel/Apartemen + no. kamar/unit, jadwal yang diinginkan"
                   rows={3}
                   className={`${inputClass(false)} resize-y`}
                 />

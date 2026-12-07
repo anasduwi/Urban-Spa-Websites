@@ -10,7 +10,7 @@ export function Testimonials() {
         <SectionHeading
           eyebrow="Testimoni"
           title="Kata Mereka Tentang Layanan Kami"
-          subtitle="Seluruh testimoni di bawah ini adalah contoh fiktif untuk keperluan tampilan."
+          subtitle="Pengalaman tamu hotel & penghuni apartemen di Jabodetabek. (Testimoni contoh untuk keperluan tampilan.)"
         />
         <div className="grid gap-5 md:grid-cols-3">
           {TESTIMONIALS.map((t) => (

@@ -75,7 +75,7 @@ export function Footer() {
               )}
               <li className="inline-flex items-start gap-2 text-blush-100/80">
                 <MapPin className="h-4 w-4 shrink-0 mt-0.5" aria-hidden />
-                <span>Melayani panggilan ke rumah, kos, apartemen, dan hotel (area Jabodetabek).</span>
+                <span>Layanan khusus hotel & apartemen di Jabodetabek — 24 jam.</span>
               </li>
             </ul>
           </div>

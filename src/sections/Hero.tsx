@@ -46,9 +46,13 @@ export function Hero() {
             <Clock className="h-3 w-3" aria-hidden />
             {slide.eyebrow}
           </Badge>
-          <h1 className="font-display text-4xl md:text-5xl lg:text-6xl font-semibold leading-tight text-balance">
+          <h1 className="sr-only">{HERO_SLIDES[0].title}</h1>
+          <p
+            aria-hidden="true"
+            className="font-display text-4xl md:text-5xl lg:text-6xl font-semibold leading-tight text-balance"
+          >
             {slide.title}
-          </h1>
+          </p>
           <p className="mt-5 text-base md:text-lg text-blush-100/80 leading-relaxed max-w-2xl">
             {slide.subtitle}
           </p>
